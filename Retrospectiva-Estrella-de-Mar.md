@@ -1,27 +1,24 @@
 ### Retrospectiva integrante 1 - Deyvid Martinez
 
 #### Dejar de hacer:
-- .
-- .
+- Entrega a última hora, y con apuros para cumplir con la fecha límite
+- No distribuir la carga de trabajo durante la semana
 
 #### Empezar a hacer:
-- 
-- 
-- .
+- Manejo del tiempo para cumplir con las asignaciones del MISO 
+- Estudiar el contenido de la semana previo a la sesión sincrónica.
 
 #### Hacer más de:
-- .
-- .
-- .
+- Mejorar la comunicación con el equipo
+- Investigar sobre las herramientas en fuentes externas al curso.
+- Repasar los vídeos del curso.
  
 #### Hacer menos de:
-- .
-- .
+- Trabajo en altas horas de la noche, debido a la falta de organización del tiempo.
 
 #### Seguir haciendo:
-- .
-- .
-- . 
+- Motivación con el aprendizaje.
+- Apoyo entre los miembros del equipo.
 
 ### Retrospectiva integrante 2 - William Sánchez
 
